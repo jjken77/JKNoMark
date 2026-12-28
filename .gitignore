@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+local.properties
+build/
+app/build/
+_tools/
+dist/
+captures/
+*.jks
+*.keystore
+HANDOFF.md
+secrets/
